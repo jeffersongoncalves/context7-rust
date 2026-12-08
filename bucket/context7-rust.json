@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/context7-rust/releases/download/0.1.0/context7-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "b8372929a8bd8213278c862b831407cd30047ee769705f5f75871f2c086c3f3c"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/context7-rust/releases/download/0.1.0/context7-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "b0c6ba554e700651982c0c9f16a854b54ff15f4b569232ca304e80189dd5cec2"
     }
   },
   "bin": "context7.exe",
