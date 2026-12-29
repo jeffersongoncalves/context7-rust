@@ -34,7 +34,7 @@ winget install JeffersonGoncalves.Context7Rust
 **Cargo**
 
 ```console
-cargo install context7-rust
+cargo install jeffersongoncalves-context7-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/context7-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `context7.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.
