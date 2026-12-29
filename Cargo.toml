@@ -1,6 +1,6 @@
 [package]
-name = "context7-rust"
-version = "0.1.1"
+name = "jeffersongoncalves-context7-rust"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Context7 from the terminal: search libraries, fetch up-to-date documentation snippets, submit sources for indexing and manage teamspace policies."
