@@ -1,17 +1,17 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Context7 from the terminal: search libraries, fetch up-to-date documentation snippets, submit sources for indexing and manage teamspace policies.",
   "homepage": "https://github.com/jeffersongoncalves/context7-rust",
   "license": "MIT",
   "notes": "Installs as `context7`. Run `composer global remove jeffersongoncalves/context7-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/context7-rust/releases/download/0.1.1/context7-rust-0.1.1-x86_64-pc-windows-msvc.zip",
-      "hash": "a0182496ad78e650d51cc55942d2f738a320c59ec93801b2b9b5f8a7b2f86cdd"
+      "url": "https://github.com/jeffersongoncalves/context7-rust/releases/download/0.1.2/context7-rust-0.1.2-x86_64-pc-windows-msvc.zip",
+      "hash": "a910d4c51e7a41315daa4141cb412ec2109d40d524d55d4ee25ba78fc5137c80"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/context7-rust/releases/download/0.1.1/context7-rust-0.1.1-aarch64-pc-windows-msvc.zip",
-      "hash": "11fcc196e8bb6d52bea58e80bb7dd86e4529e44f0917f16fc8eb6948ea9f0e56"
+      "url": "https://github.com/jeffersongoncalves/context7-rust/releases/download/0.1.2/context7-rust-0.1.2-aarch64-pc-windows-msvc.zip",
+      "hash": "0987d36d91add4a45d5f2ab984979b918bddb6f7c9c4e0a1f6d6c5e90bd235c1"
     }
   },
   "bin": "context7.exe",
